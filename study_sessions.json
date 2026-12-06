@@ -1,0 +1,57 @@
+[
+    {
+        "day": 1,
+        "subject": "Programming for Problem Solving using Python",
+        "minutes": 60
+    },
+    {
+        "day": 1,
+        "subject": "Engineering Physics",
+        "minutes": 45
+    },
+    {
+        "day": 2,
+        "subject": "Web Development I",
+        "minutes": 50
+    },
+    {
+        "day": 2,
+        "subject": "Design Thinking & Prototyping",
+        "minutes": 40
+    },
+    {
+        "day": 3,
+        "subject": "CS Fundamentals & Career Pathways",
+        "minutes": 60
+    },
+    {
+        "day": 3,
+        "subject": "Probability, Statistics & Linear Algebra",
+        "minutes": 35
+    },
+    {
+        "day": 4,
+        "subject": "Programming for Problem Solving using Python",
+        "minutes": 75
+    },
+    {
+        "day": 4,
+        "subject": "Engineering Physics",
+        "minutes": 30
+    },
+    {
+        "day": 5,
+        "subject": "Web Development I",
+        "minutes": 60
+    },
+    {
+        "day": 5,
+        "subject": "Design Thinking & Prototyping",
+        "minutes": 45
+    },
+    {
+        "day": 1,
+        "subject": "Programming for Problem Solving using Python",
+        "minutes": 60
+    }
+]
